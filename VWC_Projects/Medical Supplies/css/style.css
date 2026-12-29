@@ -5,13 +5,13 @@
 ===================================== */
 
 :root {
-    --primary-color: #087e83;    /* Main brand color for buttons and accents */
-    --secondary-color: #103e50;  /* Dark color for headings and navigation */
-    --light-color: #eaf5f6;      /* Light background for sections */
-    --background-color: #f8fafc; /* Main website background */
-    --white-color: #ffffff;      /* Background for cards and forms */
-    --text-color: #334155;       /* Default text color */
-    --border-color: #cbd5e1;     /* Border color for cards and input fields */
+  --primary-color: #087e83; /* Main brand color for buttons and accents */
+  --secondary-color: #103e50; /* Dark color for headings and navigation */
+  --light-color: #eaf5f6; /* Light background for sections */
+  --background-color: #f8fafc; /* Main website background */
+  --white-color: #ffffff; /* Background for cards and forms */
+  --text-color: #334155; /* Default text color */
+  --border-color: #cbd5e1; /* Border color for cards and input fields */
 }
 
 /* =====================================
@@ -21,15 +21,15 @@
 ===================================== */
 
 * {
-    margin: 0;              /* Remove default outer spacing */
-    padding: 0;             /* Remove default inner spacing */
-    box-sizing: border-box; /* Include padding and borders in element dimensions */
+  margin: 0; /* Remove default outer spacing */
+  padding: 0; /* Remove default inner spacing */
+  box-sizing: border-box; /* Include padding and borders in element dimensions */
 }
 
 /* Enable smooth scrolling when navigating
    to different sections of the website */
 html {
-    scroll-behavior: smooth;
+  scroll-behavior: smooth;
 }
 
 /* =====================================
@@ -39,17 +39,17 @@ html {
 ===================================== */
 
 body {
-    /* Set the default font with fallback options */
-    font-family: Arial, Helvetica, sans-serif;
+  /* Set the default font with fallback options */
+  font-family: Arial, Helvetica, sans-serif;
 
-    /* Apply the global background color */
-    background-color: var(--background-color);
+  /* Apply the global background color */
+  background-color: var(--background-color);
 
-    /* Apply the default text color */
-    color: var(--text-color);
+  /* Apply the default text color */
+  color: var(--text-color);
 
-    /* Improve readability by increasing line spacing */
-    line-height: 1.6;
+  /* Improve readability by increasing line spacing */
+  line-height: 1.6;
 }
 
 /* =====================================
@@ -59,8 +59,8 @@ body {
 ===================================== */
 
 img {
-    max-width: 100%; /* Prevent images from exceeding container width */
-    display: block;  /* Remove unwanted spacing beneath images */
+  max-width: 100%; /* Prevent images from exceeding container width */
+  display: block; /* Remove unwanted spacing beneath images */
 }
 
 /* =====================================
@@ -69,8 +69,8 @@ img {
 ===================================== */
 
 a {
-    text-decoration: none; /* Remove the default underline */
-    color: inherit;        /* Use the text color of the parent element */
+  text-decoration: none; /* Remove the default underline */
+  color: inherit; /* Use the text color of the parent element */
 }
 
 /* =====================================
@@ -80,7 +80,7 @@ a {
 ===================================== */
 
 ul {
-    list-style: none; /* Remove bullet points */
+  list-style: none; /* Remove bullet points */
 }
 
 /* =====================================
@@ -90,9 +90,9 @@ ul {
 ===================================== */
 
 .container {
-    width: 90%;        /* Occupy 90% of the available screen width */
-    max-width: 1200px; /* Prevent content from becoming too wide */
-    margin: 0 auto;   /* Center the container horizontally */
+  width: 90%; /* Occupy 90% of the available screen width */
+  max-width: 1200px; /* Prevent content from becoming too wide */
+  margin: 0 auto; /* Center the container horizontally */
 }
 
 /* =====================================
@@ -102,35 +102,35 @@ ul {
 ===================================== */
 
 .btn {
-    /* Allow the button to have padding and dimensions */
-    display: inline-block;
+  /* Allow the button to have padding and dimensions */
+  display: inline-block;
 
-    /* Apply the primary brand color */
-    background-color: var(--primary-color);
+  /* Apply the primary brand color */
+  background-color: var(--primary-color);
 
-    /* Set the button text color to white */
-    color: var(--white-color);
+  /* Set the button text color to white */
+  color: var(--white-color);
 
-    /* Add 12px vertical and 24px horizontal spacing */
-    padding: 12px 24px;
+  /* Add 12px vertical and 24px horizontal spacing */
+  padding: 12px 24px;
 
-    /* Remove the default button border */
-    border: none;
+  /* Remove the default button border */
+  border: none;
 
-    /* Create rounded corners */
-    border-radius: 6px;
+  /* Create rounded corners */
+  border-radius: 6px;
 
-    /* Inherit font properties from the parent element */
-    font: inherit;
+  /* Inherit font properties from the parent element */
+  font: inherit;
 
-    /* Make the button text bold */
-    font-weight: bold;
+  /* Make the button text bold */
+  font-weight: bold;
 
-    /* Display a hand cursor when hovering over the button */
-    cursor: pointer;
+  /* Display a hand cursor when hovering over the button */
+  cursor: pointer;
 
-    /* Create a smooth background color transition */
-    transition: background-color 0.3s ease;
+  /* Create a smooth background color transition */
+  transition: background-color 0.3s ease;
 }
 
 /* =====================================
@@ -140,8 +140,8 @@ ul {
 ===================================== */
 
 .btn:hover {
-    /* Change the button background to the secondary color */
-    background-color: var(--secondary-color);
+  /* Change the button background to the secondary color */
+  background-color: var(--secondary-color);
 }
 
 /* =====================================
@@ -152,8 +152,8 @@ ul {
 
 a:focus-visible,
 button:focus-visible {
-    outline: 3px solid #e6a700; /* Add a visible golden outline */
-    outline-offset: 4px;        /* Create space between the element and outline */
+  outline: 3px solid #e6a700; /* Add a visible golden outline */
+  outline-offset: 4px; /* Create space between the element and outline */
 }
 
 /* =====================================
@@ -163,10 +163,10 @@ button:focus-visible {
 ===================================== */
 
 .section-title {
-    text-align: center;            /* Center the heading */
-    color: var(--secondary-color); /* Apply the secondary brand color */
-    font-size: 2rem;               /* Set a scalable heading size */
-    margin-bottom: 10px;           /* Add spacing below the heading */
+  text-align: center; /* Center the heading */
+  color: var(--secondary-color); /* Apply the secondary brand color */
+  font-size: 2rem; /* Set a scalable heading size */
+  margin-bottom: 10px; /* Add spacing below the heading */
 }
 
 /* =====================================
@@ -176,6 +176,71 @@ button:focus-visible {
 ===================================== */
 
 .section-description {
-    text-align: center;  /* Center the description text */
-    margin-bottom: 35px; /* Create space before the next element */
+  text-align: center; /* Center the description text */
+  margin-bottom: 35px; /* Create space before the next element */
+}
+
+/* =====================================
+   13. HEADER AND NAVIGATION
+===================================== */
+
+/* Style the main website header */
+.site-header {
+  background-color: var(--secondary-color); /* Apply the dark brand color */
+  color: var(--white-color); /* Set header text to white */
+  padding: 20px 0; /* Add vertical spacing inside the header */
+}
+
+/* Arrange the logo and navigation links using Flexbox */
+.navbar {
+  display: flex; /* Arrange child elements horizontally */
+  justify-content: space-between; /* Position logo left and navigation right */
+  align-items: center; /* Vertically center the navigation elements */
+  gap: 20px; /* Maintain spacing between the logo and navigation links */
+}
+/* Align the logo image and brand name
+   horizontally with consistent spacing.*/
+.logo {
+  display: inline-flex; /* Arrange child elements using Flexbox while keeping the container inline */
+  align-items: center; /* Vertically center child elements within the flex container */
+  font-size: 1.5rem; /* Increase the logo text size */
+  font-weight: bold; /* Make the logo text bold */
+  gap: 12px; /* Adds space between the image and the text */
+}
+
+/* Style the logo image and maintain its original proportions */
+.logo-img {
+  height: 40px; /* Adjust this value to make the logo bigger or smaller */
+  width: auto; /* Keeps the image from stretching */
+}
+
+/* Style the Achim brand name and make it stand out*/
+.brand-name {
+  color: var(--white-color); /* Set the text color to white */
+  font-size: 2rem; /* Make the brand name larger */
+  font-weight: bold; /* Make the brand name stand out */
+}
+
+/* Style the Medical Supplies text */
+.brand-description {
+  color: #8de2df; /* Apply a light teal color */
+  font-size: 1.2rem; /* Make the description smaller */
+  font-weight: 500; /* Apply a medium font weight */
+}
+
+.nav-links {
+  display: flex; /* Arrange navigation links horizontally */
+  gap: 25px; /* Add equal spacing between navigation links */
+  flex-wrap: wrap; /* Allow links to move onto another line when needed */
+}
+
+/* Style individual navigation links */
+.nav-links a {
+  font-weight: 500; /* Apply a medium font weight */
+  transition: color 0.3s ease; /* Create a smooth color transition */
+}
+/* Provide visual feedback when users
+   hover over navigation links.*/
+.nav-links a:hover {
+  color: #8de2df; /* Change the link color to light teal on hover */
 }
