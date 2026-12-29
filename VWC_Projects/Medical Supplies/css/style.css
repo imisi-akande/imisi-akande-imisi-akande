@@ -1,0 +1,181 @@
+/* =====================================
+   1. GLOBAL VARIABLES
+   Define reusable colors to maintain
+   consistency throughout the website.
+===================================== */
+
+:root {
+    --primary-color: #087e83;    /* Main brand color for buttons and accents */
+    --secondary-color: #103e50;  /* Dark color for headings and navigation */
+    --light-color: #eaf5f6;      /* Light background for sections */
+    --background-color: #f8fafc; /* Main website background */
+    --white-color: #ffffff;      /* Background for cards and forms */
+    --text-color: #334155;       /* Default text color */
+    --border-color: #cbd5e1;     /* Border color for cards and input fields */
+}
+
+/* =====================================
+   2. CSS RESET
+   Remove default browser styling to
+   maintain a consistent appearance.
+===================================== */
+
+* {
+    margin: 0;              /* Remove default outer spacing */
+    padding: 0;             /* Remove default inner spacing */
+    box-sizing: border-box; /* Include padding and borders in element dimensions */
+}
+
+/* Enable smooth scrolling when navigating
+   to different sections of the website */
+html {
+    scroll-behavior: smooth;
+}
+
+/* =====================================
+   3. GLOBAL BODY STYLING
+   Set the default appearance of the
+   entire website.
+===================================== */
+
+body {
+    /* Set the default font with fallback options */
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* Apply the global background color */
+    background-color: var(--background-color);
+
+    /* Apply the default text color */
+    color: var(--text-color);
+
+    /* Improve readability by increasing line spacing */
+    line-height: 1.6;
+}
+
+/* =====================================
+   4. IMAGE STYLING
+   Make images responsive and prevent
+   them from overflowing their containers.
+===================================== */
+
+img {
+    max-width: 100%; /* Prevent images from exceeding container width */
+    display: block;  /* Remove unwanted spacing beneath images */
+}
+
+/* =====================================
+   5. LINK STYLING
+   Remove default browser link styles.
+===================================== */
+
+a {
+    text-decoration: none; /* Remove the default underline */
+    color: inherit;        /* Use the text color of the parent element */
+}
+
+/* =====================================
+   6. LIST STYLING
+   Remove default bullet points from
+   unordered lists, such as navigation.
+===================================== */
+
+ul {
+    list-style: none; /* Remove bullet points */
+}
+
+/* =====================================
+   7. REUSABLE CONTENT CONTAINER
+   Center website content and control
+   its width across different screen sizes.
+===================================== */
+
+.container {
+    width: 90%;        /* Occupy 90% of the available screen width */
+    max-width: 1200px; /* Prevent content from becoming too wide */
+    margin: 0 auto;   /* Center the container horizontally */
+}
+
+/* =====================================
+   8. REUSABLE BUTTON STYLING
+   Create consistent buttons for navigation,
+   hero sections, products, and forms.
+===================================== */
+
+.btn {
+    /* Allow the button to have padding and dimensions */
+    display: inline-block;
+
+    /* Apply the primary brand color */
+    background-color: var(--primary-color);
+
+    /* Set the button text color to white */
+    color: var(--white-color);
+
+    /* Add 12px vertical and 24px horizontal spacing */
+    padding: 12px 24px;
+
+    /* Remove the default button border */
+    border: none;
+
+    /* Create rounded corners */
+    border-radius: 6px;
+
+    /* Inherit font properties from the parent element */
+    font: inherit;
+
+    /* Make the button text bold */
+    font-weight: bold;
+
+    /* Display a hand cursor when hovering over the button */
+    cursor: pointer;
+
+    /* Create a smooth background color transition */
+    transition: background-color 0.3s ease;
+}
+
+/* =====================================
+   9. BUTTON HOVER EFFECT
+   Provide visual feedback when a user
+   places their mouse over a button.
+===================================== */
+
+.btn:hover {
+    /* Change the button background to the secondary color */
+    background-color: var(--secondary-color);
+}
+
+/* =====================================
+   10. KEYBOARD ACCESSIBILITY
+   Help users identify focused links and
+   buttons when navigating with a keyboard.
+===================================== */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #e6a700; /* Add a visible golden outline */
+    outline-offset: 4px;        /* Create space between the element and outline */
+}
+
+/* =====================================
+   11. REUSABLE SECTION HEADING
+   Maintain consistent heading styles
+   throughout the website.
+===================================== */
+
+.section-title {
+    text-align: center;            /* Center the heading */
+    color: var(--secondary-color); /* Apply the secondary brand color */
+    font-size: 2rem;               /* Set a scalable heading size */
+    margin-bottom: 10px;           /* Add spacing below the heading */
+}
+
+/* =====================================
+   12. REUSABLE SECTION DESCRIPTION
+   Style introductory paragraphs below
+   section headings.
+===================================== */
+
+.section-description {
+    text-align: center;  /* Center the description text */
+    margin-bottom: 35px; /* Create space before the next element */
+}
