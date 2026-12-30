@@ -329,3 +329,85 @@ button:focus-visible {
     width: 100%; /* Allow the image container to occupy the full available width */
   }
 }
+
+/* =====================================
+   16. PRODUCTS SECTION
+===================================== */
+
+.products {
+  padding: 70px 0; /* Add vertical spacing above and below the products section */
+}
+
+/* Automatically responsive grid */
+.product-grid {
+  display: grid; /* Use CSS Grid to organize product cards into rows and columns */
+
+  /* Automatically create responsive columns with a preferred minimum width of 280px */
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 25px; /* Add equal spacing between rows and columns */
+}
+
+/* Individual product card */
+.product-card {
+  display: flex; /* Use Flexbox to organize the card elements */
+  flex-direction: column; /* Stack the image, text, price, and button vertically */
+  background-color: var(--white-color); /* Apply a white background */
+  border: 1px solid var(--border-color); /* Add a thin border around the card */
+  border-radius: 10px; /* Create rounded card corners */
+  overflow: hidden; /* Prevent content from extending beyond the rounded corners */
+
+  /* Add a subtle shadow to create depth */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+
+  /* Create smooth animations for movement and shadow changes */
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* Card hover effect */
+.product-card:hover {
+  transform: translateY(-5px); /* Move the card upward by 5px */
+
+  /* Increase the shadow to create a floating effect */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Product images */
+.product-card img {
+  width: 100%; /* Allow the image to occupy the full card width */
+  height: 220px; /* Maintain a consistent height for all product images */
+  object-fit: contain; /* Display the entire image without stretching or cropping */
+  background-color: #f1f5f9; /* Apply a light gray background behind the image */
+  padding: 15px; /* Add inner spacing around the product image */
+}
+
+/* Card text and button */
+.card-content {
+  display: flex; /* Use Flexbox to organize the card content */
+  flex-direction: column; /* Stack content elements vertically */
+  flex: 1; /* Allow the content area to fill the remaining card space */
+  padding: 20px; /* Add inner spacing around the card content */
+  gap: 12px; /* Maintain consistent spacing between content elements */
+}
+
+/* Style individual product headings */
+.card-content h3 {
+  color: var(--secondary-color); /* Apply the secondary brand color */
+}
+
+/* Make product prices prominent and
+   maintain consistent vertical alignment. */
+.price {
+  display: block; /* Display the price on its own line */
+  color: var(--primary-color); /* Apply the primary brand color */
+  font-size: 1.25rem; /* Increase the price text size */
+  font-weight: bold; /* Make the price stand out */
+  margin-top: auto; /* Push the price toward the bottom of the content area */
+}
+
+/* Maintain consistent button alignment
+   across all medical product cards. */
+.card-content .btn {
+  text-align: center; /* Center the button text horizontally */
+}
