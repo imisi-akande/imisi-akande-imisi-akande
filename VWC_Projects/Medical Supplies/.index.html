@@ -206,6 +206,87 @@
           </div>
         </div>
       </section>
+      <!-- Layout 3: Request Form -->
+
+      <section class="forms" id="forms">
+        <div class="container">
+          <!-- Section heading and description -->
+          <h2 class="section-title">Contact Us</h2>
+
+          <p class="section-description">
+            Have questions about our medical supplies? Our team is here to help
+            you.
+          </p>
+
+          <!-- Customer inquiry form -->
+          <form
+            class="contact-form"
+            action="https://formspree.io/f/xnpvwkep"
+            method="POST"
+          >
+            <!-- Customer full name -->
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your full name"
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <!-- Customer email address -->
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email address"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <!-- Customer inquiry category -->
+            <div class="form-group">
+              <label for="subject">Inquiry Type</label>
+              <select id="subject" name="subject" required>
+                <option value="" disabled selected>
+                  Select an inquiry type
+                </option>
+                <option value="product-inquiry">Product Inquiry</option>
+                <option value="bulk-order">Bulk Order</option>
+                <option value="delivery">Shipping and Delivery</option>
+                <option value="customer-support">Customer Support</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <!-- Customer message -->
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="How can we help you?"
+                required
+              ></textarea>
+            </div>
+
+            <!-- Privacy reminder -->
+            <p class="form-note">
+              Please do not include any sensitive medical information.
+            </p>
+
+            <!-- Form submission button -->
+            <button type="submit" class="btn submit-btn">Send Message</button>
+          </form>
+        </div>
+      </section>
     </main>
 
     <!-- Website footer -->

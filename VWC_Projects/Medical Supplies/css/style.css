@@ -343,7 +343,7 @@ button:focus-visible {
   display: grid; /* Use CSS Grid to organize product cards into rows and columns */
 
   /* Automatically create responsive columns with a preferred minimum width of 280px */
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
   gap: 25px; /* Add equal spacing between rows and columns */
 }
 
@@ -352,7 +352,7 @@ button:focus-visible {
   display: flex; /* Use Flexbox to organize the card elements */
   flex-direction: column; /* Stack the image, text, price, and button vertically */
   background-color: var(--white-color); /* Apply a white background */
-  border: 1px solid var(--border-color); /* Add a thin border around the card */
+  border: 2px solid var(--border-color); /* Add a thin border around the card */
   border-radius: 10px; /* Create rounded card corners */
   overflow: hidden; /* Prevent content from extending beyond the rounded corners */
 
@@ -410,4 +410,158 @@ button:focus-visible {
    across all medical product cards. */
 .card-content .btn {
   text-align: center; /* Center the button text horizontally */
+}
+
+/* =====================================
+   17. CONTACT FORM SECTION
+   Create a welcoming background and
+   provide spacing around the form.
+===================================== */
+
+.forms {
+  background-color: var(--light-color); /* Apply a light teal background */
+  padding: 70px 0; /* Add vertical spacing around the section */
+}
+
+/* Create a centered and professional
+   card-style form layout. */
+
+.contact-form {
+  display: flex; /* Use Flexbox to organize form elements */
+  flex-direction: column; /* Stack form elements vertically */
+  gap: 20px; /* Add consistent spacing between form groups */
+  width: 100%; /* Allow the form to fill the available width */
+  max-width: 650px; /* Prevent the form from becoming too wide */
+  margin: 0 auto; /* Center the form horizontally */
+  padding: 35px; /* Add inner spacing around the form */
+  background-color: var(--white-color); /* Apply a white background */
+  border: 1px solid var(--border-color); /* Add a subtle border */
+  border-radius: 12px; /* Create rounded form corners */
+
+  /* Add a subtle shadow to create depth */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Keep each label and its corresponding
+   input field organized together. */
+
+.form-group {
+  display: flex; /* Use Flexbox to organize labels and inputs */
+  flex-direction: column; /* Position each label above its input */
+  gap: 8px; /* Add spacing between labels and input fields */
+}
+
+/* Make input field labels clear
+   and easy to read. */
+
+.form-group label {
+  color: var(--secondary-color); /* Apply the secondary brand color */
+  font-size: 0.95rem; /* Set a readable label font size */
+  font-weight: 600; /* Make labels slightly bold */
+}
+
+/* Maintain consistent styling across
+   input fields, dropdowns, and textareas. */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%; /* Fill the available width of the form group */
+  padding: 12px 15px; /* Add comfortable inner spacing */
+  border: 1px solid var(--border-color); /* Add a light border */
+  border-radius: 6px; /* Create rounded input corners */
+  background-color: var(--white-color); /* Apply a white background */
+  color: var(--text-color); /* Apply the default text color */
+  font: inherit; /* Use the website's default font properties */
+
+  /* Create smooth transitions when fields receive focus */
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* Style placeholder text inside input fields */
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #64748b; /* Apply a muted gray color */
+  font-size: 0.9rem; /* Make placeholder text slightly smaller */
+}
+
+/* Highlight the active input field
+   and improve keyboard accessibility. */
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--primary-color); /* Highlight the active field */
+
+  /* Add a visible outline around the active field */
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+
+  /* Add a soft teal glow around the field */
+  box-shadow: 0 0 0 4px rgba(8, 126, 131, 0.1);
+}
+
+/* 36. Provide enough space for customers
+   to write detailed messages. */
+
+.form-group textarea {
+  min-height: 150px; /* Set a minimum height for the message field */
+  resize: vertical; /* Allow vertical resizing without affecting form width */
+}
+
+/* Indicate that the dropdown menu
+   is an interactive element.  */
+
+.form-group select {
+  cursor: pointer; /* Display a hand cursor over the dropdown */
+}
+
+/*  Display additional instructions
+   using smaller, readable text. */
+
+.form-note {
+  font-size: 0.85rem; /* Reduce the instruction text size */
+  color: #64748b; /* Apply a muted gray color */
+  line-height: 1.5; /* Improve readability */
+}
+
+/* Reuse the global button styles and
+   make the submit button full-width.
+ */
+
+.submit-btn {
+  width: 100%; /* Allow the button to fill the form width */
+  padding: 14px 20px; /* Add comfortable button spacing */
+  font-size: 1rem; /* Set a readable button text size */
+  text-align: center; /* Center the button text */
+}
+
+/* Adjust form spacing for tablets
+   and mobile devices. */
+@media (width <= 768px) {
+  .forms {
+    padding: 45px 0; /* Reduce vertical section spacing */
+  }
+
+  .contact-form {
+    padding: 25px; /* Reduce inner form spacing */
+    gap: 18px; /* Reduce spacing between form groups */
+  }
+}
+
+/* Adjust the form for smaller mobile devices */
+@media (width <= 480px) {
+  .contact-form {
+    padding: 20px; /* Reduce padding to maximize available space */
+    border-radius: 8px; /* Use slightly smaller rounded corners */
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    padding: 12px; /* Maintain comfortable input spacing */
+    font-size: 1rem; /* Maintain readable input text on mobile */
+  }
 }
