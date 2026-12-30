@@ -41,7 +41,7 @@ This project demonstrates three responsive website layouts:
 
 ## Project Structure
 
-VWC_Projects/Achim-medical-supplies/
+VWC_Projects/Medical Supplies/
 index.html
 css/
 style.css
