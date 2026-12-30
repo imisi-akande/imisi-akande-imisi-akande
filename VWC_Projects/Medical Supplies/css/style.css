@@ -244,3 +244,88 @@ button:focus-visible {
 .nav-links a:hover {
   color: #8de2df; /* Change the link color to light teal on hover */
 }
+
+/* =====================================
+   14. HERO SECTION
+   Create a welcoming introduction with
+   promotional text and a medical image.
+===================================== */
+
+.hero {
+  background-color: var(--light-color); /* Apply a light background color */
+  padding: 80px 0; /* Add vertical spacing above and below the hero content */
+}
+
+.hero-content {
+  display: flex; /* Use Flexbox to create a horizontal layout */
+  align-items: center; /* Vertically center the text and image */
+  gap: 40px; /* Add spacing between the text and image */
+}
+
+.hero-text,
+.hero-image {
+  flex: 1; /* Allow both elements to share the available space equally */
+  min-width: 0; /* Allow elements to shrink and prevent content overflow */
+}
+
+.hero-label {
+  color: var(--primary-color); /* Apply the primary brand color */
+  font-size: 0.85rem; /* Set a smaller font size for the label */
+  font-weight: bold; /* Make the introductory label stand out */
+  letter-spacing: 2px; /* Increase spacing between individual letters */
+  margin-bottom: 15px; /* Add spacing below the label */
+}
+
+.hero-text h1 {
+  color: var(--secondary-color); /* Apply the secondary brand color */
+  font-size: clamp(
+    2rem,
+    4vw,
+    3rem
+  ); /* Adjust font size based on screen width */
+  line-height: 1.2; /* Control spacing between lines of the heading */
+  margin-bottom: 20px; /* Add spacing below the main heading */
+}
+
+.hero-text p {
+  margin-bottom: 25px; /* Add spacing between the paragraph and the next element */
+}
+
+.hero-image img {
+  width: 100%; /* Allow the image to fill its parent container */
+  height: auto; /* Allow the browser to calculate the image height */
+  border-radius: 12px; /* Create smooth, rounded image corners */
+}
+
+/* =====================================
+   15. RESPONSIVE DESIGN
+   Adjust the navigation and hero section
+   for tablets and mobile devices with
+   screen widths of 768px or smaller.
+===================================== */
+
+@media (width <= 768px) {
+  .navbar {
+    flex-direction: column; /* Stack the logo and navigation links vertically */
+    gap: 15px; /* Add spacing between the logo and navigation links */
+  }
+
+  .nav-links {
+    justify-content: center; /* Center the navigation links horizontally */
+    gap: 20px; /* Maintain consistent spacing between navigation links */
+  }
+
+  .hero {
+    padding: 45px 0; /* Reduce vertical padding to save space on smaller screens */
+  }
+
+  .hero-content {
+    flex-direction: column; /* Stack the hero text and image vertically */
+    text-align: center; /* Center the hero heading, description, and button */
+    gap: 30px; /* Add spacing between the hero text and image */
+  }
+
+  .hero-image {
+    width: 100%; /* Allow the image container to occupy the full available width */
+  }
+}
