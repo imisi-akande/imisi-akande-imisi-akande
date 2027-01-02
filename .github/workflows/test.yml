@@ -5,7 +5,24 @@ on: [push, pull_request]
 jobs:
   test:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: VWC_Projects/Javascript_challenge
     steps:
-      - uses: actions/checkout@v2
-      - name: Run tests
+      # Step 1: Download the repository code
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # Step 2: Install and configure Node.js
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      # Step 3: Install project dependencies
+      - name: Install dependencies
+        run: npm ci      // Clean Install
+
+      # Step 4: Run all JavaScript unit tests
+      - name: Run unit tests
         run: npm test
